@@ -1,0 +1,4 @@
+CONFIG  = {
+    'login-username' : 'standard_user',
+    'login-password' : 'secret_sauce'
+}
